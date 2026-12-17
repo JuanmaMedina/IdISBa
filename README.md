@@ -1,4 +1,4 @@
-# idisba
+# IdISBa
 
 Research scripts for copy-number variant (CNV) analysis in human sequencing data. The repository includes an exome-depth workflow, a whole-genome sequencing workflow, VarScan/Circular Binary Segmentation utilities, and a BAM preparation script.
 
@@ -77,9 +77,3 @@ The scripts do not expose a common command-line interface. Review the code and i
 The repository does not include input data, pinned software versions, or a test dataset. Record the reference genome build, input data provenance, software and package versions, and any changes to paths or calling parameters for each analysis.
 
 CNV calls are computational results that require review and validation appropriate to the study. The example thresholds and sample configurations in these scripts should not be assumed suitable for every dataset.
-
-## Citation and license
-
-No associated publication or citation is identified in the repository files. Add the relevant citation if these scripts support a publication or dataset.
-
-The repository does not include a `LICENSE` file, so reuse and redistribution terms are unspecified. Add a license that reflects the authors’ intent before inviting reuse.
